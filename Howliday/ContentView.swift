@@ -12,8 +12,10 @@ struct ContentView: View {
         VStack {
             Image(systemName: "dog")
                 .imageScale(.large)
-                .foregroundStyle(.tint)
+                .foregroundStyle(.brown)
+                .padding(.bottom, 12)
             Text("Hello, Aus!")
+                .fontWeight(.bold)
         }
         .padding()
     }
